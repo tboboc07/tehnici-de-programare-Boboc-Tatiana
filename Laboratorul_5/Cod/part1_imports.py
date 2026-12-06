@@ -37,10 +37,6 @@ with urllib.request.urlopen(req, timeout=TIMEOUT) as response_std:
 
 # Exercitiul 5: Priviti in interiorul unui modul
 print ("\n--- Exercitiul 5 ---")
-# print(dir(requests))
-# 'get' -> functie (sau wrapper pe o metoda de sesiune)
-# 'Session' -> clasa
-# 'exceptions' -> modul (submodul)
 
 # Exercitiul 6: Cititi documentatia
 print ("\n--- Exercitiul 6 ---")
