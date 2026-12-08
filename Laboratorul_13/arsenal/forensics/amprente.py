@@ -1,3 +1,5 @@
+# arsenal/forensics/amprente.py
+# Unealta de forensics: tip dupa magic bytes + amprenta SHA-256, cu with peste tot.
 import argparse
 import hashlib
 import os
@@ -29,3 +31,15 @@ def scaneaza(folder):
         if os.path.isfile(cale):
             rez.append(amprenta_fisier(cale))
     return rez
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Amprente SHA-256 si tip pentru fisierele dintr-un folder")
+    parser.add_argument("folder", help="folderul de examinat")
+    args = parser.parse_args()
+    for fisa in scaneaza(args.folder):
+        print(f"{fisa['nume']:14} {fisa['tip']:11} {fisa['sha256']}")
+
+
+if __name__ == "__main__":
+    main()
